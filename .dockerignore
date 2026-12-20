@@ -1,0 +1,6 @@
+*
+!requirements.txt
+!tracedesk/
+!web/
+!artifacts/
+**/__pycache__

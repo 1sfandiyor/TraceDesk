@@ -1,0 +1,5280 @@
+[
+  {
+    "id": "TD-24236",
+    "at": "2026-12-04T01:50:11Z",
+    "amount": 496000,
+    "usual": 747000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-04T01:36:03Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T01:38:54Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T01:42:10Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T01:42:22Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-04T01:46:50Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-04T01:48:55Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 0
+  },
+  {
+    "id": "TD-24080",
+    "at": "2026-12-04T03:54:16Z",
+    "amount": 478000,
+    "usual": 129000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-04T03:40:09Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T03:41:06Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T03:43:06Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T03:44:58Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T03:47:41Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T03:49:45Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-04T03:51:22Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24354",
+    "at": "2026-12-04T04:51:44Z",
+    "amount": 1799000,
+    "usual": 1107000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-04T04:37:52Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T04:38:52Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T04:44:36Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T04:45:02Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-04T04:48:15Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-04T04:49:18Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24345",
+    "at": "2026-12-04T06:08:39Z",
+    "amount": 31000,
+    "usual": 110000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-04T05:54:30Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T05:55:37Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T05:56:48Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T05:58:00Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-04T06:01:33Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-04T06:02:17Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 0
+  },
+  {
+    "id": "TD-24120",
+    "at": "2026-12-04T07:03:54Z",
+    "amount": 1384000,
+    "usual": 905000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-04T06:51:03Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T06:57:30Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T06:57:36Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T06:59:32Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T06:59:52Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T07:01:49Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-04T07:02:24Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-04T07:02:48Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24442",
+    "at": "2026-12-04T10:26:35Z",
+    "amount": 301000,
+    "usual": 85000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-04T10:11:40Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T10:15:08Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T10:16:22Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-04T10:17:59Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-04T10:24:24Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24428",
+    "at": "2026-12-04T10:55:36Z",
+    "amount": 4290000,
+    "usual": 945000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-04T10:42:59Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T10:44:19Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T10:44:38Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T10:45:23Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T10:46:34Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T10:54:32Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-04T10:55:04Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24276",
+    "at": "2026-12-04T12:02:36Z",
+    "amount": 2986000,
+    "usual": 862000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-04T11:49:41Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T11:51:02Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T11:51:15Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T11:54:08Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-04T11:55:44Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-04T11:58:37Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24229",
+    "at": "2026-12-04T13:41:36Z",
+    "amount": 5504000,
+    "usual": 1236000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-04T13:28:56Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T13:29:40Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T13:30:11Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-04T13:41:03Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24437",
+    "at": "2026-12-04T21:24:35Z",
+    "amount": 1411000,
+    "usual": 365000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-04T21:12:54Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T21:13:57Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T21:14:54Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T21:16:45Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T21:18:33Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T21:20:24Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-04T21:22:11Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24147",
+    "at": "2026-12-04T21:52:25Z",
+    "amount": 2921000,
+    "usual": 764000,
+    "velocity": 6,
+    "events": [
+      {
+        "at": "2026-12-04T21:38:39Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T21:40:51Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T21:42:58Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T21:50:46Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-04T21:52:09Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24112",
+    "at": "2026-12-04T22:16:43Z",
+    "amount": 9579000,
+    "usual": 728000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-04T22:06:16Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T22:06:34Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T22:08:55Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T22:13:55Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-04T22:14:12Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-04T22:14:59Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24915",
+    "at": "2026-12-05T00:00:12Z",
+    "amount": 1912000,
+    "usual": 1242000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-04T23:45:22Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T23:50:21Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T23:54:25Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T23:57:54Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-04T23:58:29Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-05T00:00:04Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24858",
+    "at": "2026-12-05T00:33:00Z",
+    "amount": 1224000,
+    "usual": 341000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-05T00:28:15Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T00:31:20Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-05T00:32:08Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-05T00:32:47Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24813",
+    "at": "2026-12-05T01:33:30Z",
+    "amount": 1128000,
+    "usual": 343000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-05T01:19:01Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T01:23:15Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T01:28:40Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T01:29:55Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T01:30:51Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-05T01:33:03Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24611",
+    "at": "2026-12-05T02:36:23Z",
+    "amount": 1358000,
+    "usual": 692000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-05T02:21:56Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T02:22:15Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T02:24:19Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T02:26:46Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T02:30:15Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T02:30:23Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-05T02:30:55Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-05T02:34:01Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24696",
+    "at": "2026-12-05T04:24:57Z",
+    "amount": 3068000,
+    "usual": 1051000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-05T04:14:10Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T04:20:03Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T04:22:22Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T04:23:17Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-05T04:24:01Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24962",
+    "at": "2026-12-05T06:48:54Z",
+    "amount": 3284000,
+    "usual": 587000,
+    "velocity": 2,
+    "events": [
+      {
+        "at": "2026-12-05T06:34:46Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T06:43:07Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T06:43:12Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T06:44:59Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T06:45:46Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-05T06:45:56Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24866",
+    "at": "2026-12-05T14:23:47Z",
+    "amount": 9128000,
+    "usual": 931000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-05T14:12:27Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T14:13:14Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T14:19:04Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T14:19:12Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-05T14:19:49Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24660",
+    "at": "2026-12-05T14:40:09Z",
+    "amount": 1489000,
+    "usual": 1239000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-05T14:28:07Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T14:30:00Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T14:32:40Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T14:34:47Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T14:35:58Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-05T14:39:59Z",
+        "kind": "login_new"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24542",
+    "at": "2026-12-05T16:46:30Z",
+    "amount": 1430000,
+    "usual": 689000,
+    "velocity": 2,
+    "events": [
+      {
+        "at": "2026-12-05T16:32:24Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T16:33:37Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T16:33:38Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T16:35:43Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T16:36:08Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-05T16:40:31Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-05T16:42:07Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 0
+  },
+  {
+    "id": "TD-24528",
+    "at": "2026-12-05T17:04:06Z",
+    "amount": 2536000,
+    "usual": 515000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-05T16:50:26Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T16:51:53Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T16:52:19Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T16:54:32Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-05T16:55:23Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24821",
+    "at": "2026-12-05T20:13:24Z",
+    "amount": 1082000,
+    "usual": 960000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-05T20:00:59Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T20:01:56Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T20:02:13Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T20:02:39Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T20:05:14Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-05T20:11:13Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24894",
+    "at": "2026-12-05T20:22:42Z",
+    "amount": 5885000,
+    "usual": 629000,
+    "velocity": 6,
+    "events": [
+      {
+        "at": "2026-12-05T20:10:31Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T20:11:17Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T20:15:15Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T20:15:39Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T20:16:07Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-05T20:16:50Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24799",
+    "at": "2026-12-05T20:54:11Z",
+    "amount": 1628000,
+    "usual": 740000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-05T20:42:06Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T20:46:46Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T20:49:06Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-05T20:50:04Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-05T20:53:33Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24750",
+    "at": "2026-12-05T20:59:56Z",
+    "amount": 1851000,
+    "usual": 1268000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-05T20:48:22Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T20:52:04Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T20:54:02Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T20:55:41Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-05T20:58:22Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24868",
+    "at": "2026-12-05T22:25:23Z",
+    "amount": 1236000,
+    "usual": 264000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-05T22:13:17Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T22:13:24Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T22:20:27Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T22:20:48Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-05T22:20:55Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-24929",
+    "at": "2026-12-05T23:42:05Z",
+    "amount": 6076000,
+    "usual": 1207000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-05T23:31:21Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T23:31:28Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T23:31:56Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T23:36:08Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-05T23:36:59Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-05T23:37:32Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25307",
+    "at": "2026-12-06T00:42:01Z",
+    "amount": 2148000,
+    "usual": 170000,
+    "velocity": 2,
+    "events": [
+      {
+        "at": "2026-12-06T00:29:38Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T00:33:06Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T00:39:57Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T00:40:05Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-06T00:41:40Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25165",
+    "at": "2026-12-06T04:01:28Z",
+    "amount": 6323000,
+    "usual": 787000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-06T03:48:16Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T03:50:36Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T03:50:42Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T03:50:49Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T03:56:56Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-06T03:57:58Z",
+        "kind": "login_new"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25356",
+    "at": "2026-12-06T11:10:42Z",
+    "amount": 1116000,
+    "usual": 753000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-06T10:56:58Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T10:57:05Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T11:06:47Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T11:06:52Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-06T11:10:39Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25392",
+    "at": "2026-12-06T13:32:47Z",
+    "amount": 5170000,
+    "usual": 897000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-06T13:21:48Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T13:23:04Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T13:23:38Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T13:24:43Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T13:26:26Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T13:27:04Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-06T13:31:34Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25229",
+    "at": "2026-12-06T14:45:38Z",
+    "amount": 952000,
+    "usual": 686000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-06T14:31:05Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T14:35:55Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T14:39:51Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T14:45:18Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-06T14:45:32Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25168",
+    "at": "2026-12-06T15:53:43Z",
+    "amount": 515000,
+    "usual": 101000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-06T15:44:21Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T15:52:42Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T15:53:33Z",
+        "kind": "login_new"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25351",
+    "at": "2026-12-06T18:34:32Z",
+    "amount": 1618000,
+    "usual": 288000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-06T18:20:07Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T18:25:34Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T18:30:31Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-06T18:33:57Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25403",
+    "at": "2026-12-06T19:17:52Z",
+    "amount": 1247000,
+    "usual": 544000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-06T19:03:25Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T19:04:59Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T19:07:09Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T19:08:54Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T19:11:49Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T19:15:02Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-06T19:16:13Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25227",
+    "at": "2026-12-06T20:26:52Z",
+    "amount": 1256000,
+    "usual": 341000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-06T20:13:40Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T20:18:05Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T20:24:37Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T20:24:44Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-06T20:26:02Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25068",
+    "at": "2026-12-06T21:28:29Z",
+    "amount": 1949000,
+    "usual": 812000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-06T21:15:41Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T21:23:06Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-06T21:25:49Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 0
+  },
+  {
+    "id": "TD-25173",
+    "at": "2026-12-06T21:45:03Z",
+    "amount": 190000,
+    "usual": 121000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-06T21:33:23Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T21:34:00Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T21:34:25Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T21:36:28Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-06T21:38:05Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-06T21:40:19Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-06T21:43:38Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25650",
+    "at": "2026-12-07T01:45:11Z",
+    "amount": 12748000,
+    "usual": 901000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-07T01:32:58Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T01:40:19Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T01:43:06Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-07T01:43:30Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-07T01:43:54Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25710",
+    "at": "2026-12-07T03:13:05Z",
+    "amount": 2273000,
+    "usual": 532000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-07T03:03:08Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T03:04:02Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T03:06:38Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-07T03:08:53Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25864",
+    "at": "2026-12-07T05:52:17Z",
+    "amount": 2040000,
+    "usual": 411000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-07T05:41:26Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T05:42:50Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T05:50:13Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-07T05:51:50Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25716",
+    "at": "2026-12-07T06:46:13Z",
+    "amount": 2355000,
+    "usual": 1017000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-07T06:33:54Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T06:35:08Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T06:42:26Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-07T06:44:00Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25994",
+    "at": "2026-12-07T11:22:28Z",
+    "amount": 2328000,
+    "usual": 851000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-07T11:09:46Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T11:12:40Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T11:14:15Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T11:19:12Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T11:20:26Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-07T11:21:27Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25673",
+    "at": "2026-12-07T11:29:20Z",
+    "amount": 1568000,
+    "usual": 489000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-07T11:17:57Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T11:18:41Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T11:21:34Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T11:22:24Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T11:23:16Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T11:25:56Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-07T11:27:49Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25844",
+    "at": "2026-12-07T12:34:19Z",
+    "amount": 1014000,
+    "usual": 72000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-07T12:20:08Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T12:20:19Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T12:22:03Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T12:24:01Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T12:27:44Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T12:29:42Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-07T12:30:39Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-07T12:33:51Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25777",
+    "at": "2026-12-07T15:57:20Z",
+    "amount": 211000,
+    "usual": 286000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-07T15:42:31Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T15:44:06Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T15:44:52Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T15:45:11Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T15:45:56Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T15:47:13Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-07T15:51:53Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-07T15:51:58Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25817",
+    "at": "2026-12-07T18:26:40Z",
+    "amount": 7268000,
+    "usual": 547000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-07T18:12:58Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T18:19:02Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T18:20:02Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T18:21:24Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T18:22:55Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-07T18:23:00Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25620",
+    "at": "2026-12-07T22:11:59Z",
+    "amount": 538000,
+    "usual": 102000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-07T22:07:30Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T22:11:24Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-07T22:11:53Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25728",
+    "at": "2026-12-07T22:15:19Z",
+    "amount": 2037000,
+    "usual": 253000,
+    "velocity": 6,
+    "events": [
+      {
+        "at": "2026-12-07T22:01:03Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T22:05:21Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T22:05:41Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T22:06:07Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T22:07:28Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-07T22:10:51Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-07T22:11:19Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25666",
+    "at": "2026-12-07T23:10:49Z",
+    "amount": 1275000,
+    "usual": 527000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-07T22:59:48Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T22:59:59Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T23:04:01Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-07T23:06:56Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-07T23:09:34Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-25937",
+    "at": "2026-12-07T23:33:48Z",
+    "amount": 1553000,
+    "usual": 1029000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-07T23:19:01Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T23:19:14Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T23:19:17Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T23:24:23Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-07T23:26:52Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-07T23:26:59Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-07T23:31:55Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26076",
+    "at": "2026-12-08T02:32:15Z",
+    "amount": 3651000,
+    "usual": 938000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-08T02:19:22Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T02:20:37Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T02:24:13Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T02:24:42Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T02:25:50Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-08T02:26:55Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26154",
+    "at": "2026-12-08T02:57:22Z",
+    "amount": 2672000,
+    "usual": 1001000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-08T02:42:50Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T02:43:19Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T02:45:02Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T02:45:15Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-08T02:46:18Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-08T02:57:03Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26087",
+    "at": "2026-12-08T04:04:29Z",
+    "amount": 1085000,
+    "usual": 1194000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-08T03:50:40Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T03:50:57Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T03:51:51Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T03:53:31Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T03:53:33Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-08T03:55:35Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-08T04:03:34Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26422",
+    "at": "2026-12-08T04:36:32Z",
+    "amount": 323000,
+    "usual": 1198000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-08T04:21:55Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T04:23:00Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T04:23:06Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T04:24:37Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T04:25:27Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-08T04:31:39Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-08T04:34:18Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 0
+  },
+  {
+    "id": "TD-26292",
+    "at": "2026-12-08T06:35:59Z",
+    "amount": 2002000,
+    "usual": 1250000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-08T06:22:10Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T06:24:46Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T06:28:08Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T06:29:32Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-08T06:29:43Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-08T06:33:11Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26319",
+    "at": "2026-12-08T10:50:00Z",
+    "amount": 3542000,
+    "usual": 982000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-08T10:42:48Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T10:44:50Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T10:45:57Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T10:47:16Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-08T10:48:14Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-08T10:49:59Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26274",
+    "at": "2026-12-08T14:18:49Z",
+    "amount": 2940000,
+    "usual": 781000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-08T14:08:43Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T14:09:50Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T14:10:54Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T14:13:15Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T14:15:27Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T14:15:32Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-08T14:16:50Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26284",
+    "at": "2026-12-08T14:54:29Z",
+    "amount": 1082000,
+    "usual": 183000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-08T14:39:42Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T14:40:18Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T14:41:31Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T14:41:42Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T14:45:19Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T14:46:55Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-08T14:51:04Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-08T14:53:15Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26402",
+    "at": "2026-12-08T16:21:32Z",
+    "amount": 7238000,
+    "usual": 1287000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-08T16:08:10Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T16:15:34Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T16:15:56Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T16:18:04Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T16:18:51Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-08T16:21:06Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26133",
+    "at": "2026-12-08T17:31:27Z",
+    "amount": 1014000,
+    "usual": 297000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-08T17:17:16Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T17:17:22Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T17:18:11Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T17:25:40Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-08T17:25:49Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-08T17:28:12Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26126",
+    "at": "2026-12-08T20:45:51Z",
+    "amount": 3740000,
+    "usual": 723000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-08T20:36:43Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T20:37:22Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T20:38:23Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T20:39:50Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T20:42:30Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-08T20:43:21Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-08T20:45:37Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26462",
+    "at": "2026-12-08T20:49:37Z",
+    "amount": 446000,
+    "usual": 137000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-08T20:35:22Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T20:35:41Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-08T20:43:51Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 0
+  },
+  {
+    "id": "TD-26198",
+    "at": "2026-12-08T22:20:09Z",
+    "amount": 2991000,
+    "usual": 1198000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-08T22:05:36Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T22:06:01Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T22:09:21Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-08T22:16:26Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26321",
+    "at": "2026-12-08T22:40:03Z",
+    "amount": 344000,
+    "usual": 441000,
+    "velocity": 6,
+    "events": [
+      {
+        "at": "2026-12-08T22:26:24Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T22:28:49Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T22:28:51Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T22:29:20Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T22:33:30Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-08T22:35:02Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-08T22:39:52Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26083",
+    "at": "2026-12-08T22:49:34Z",
+    "amount": 5919000,
+    "usual": 1292000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-08T22:34:40Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T22:37:34Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T22:38:59Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T22:44:17Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T22:47:12Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-08T22:48:05Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26437",
+    "at": "2026-12-08T23:42:17Z",
+    "amount": 5305000,
+    "usual": 437000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-08T23:28:50Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T23:32:27Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-08T23:33:06Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-08T23:33:54Z",
+        "kind": "login_known"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26663",
+    "at": "2026-12-09T02:31:55Z",
+    "amount": 6013000,
+    "usual": 738000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-09T02:21:39Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T02:21:52Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T02:26:24Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-09T02:30:24Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-09T02:31:51Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26526",
+    "at": "2026-12-09T03:59:35Z",
+    "amount": 259000,
+    "usual": 266000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-09T03:47:08Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T03:49:52Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T03:52:21Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T03:56:27Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-09T03:57:02Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-09T03:58:38Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26650",
+    "at": "2026-12-09T04:33:04Z",
+    "amount": 13119000,
+    "usual": 1010000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-09T04:18:49Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T04:20:02Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T04:21:30Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-09T04:21:32Z",
+        "kind": "login_new"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26884",
+    "at": "2026-12-09T04:45:10Z",
+    "amount": 2670000,
+    "usual": 943000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-09T04:33:26Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T04:35:32Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T04:39:11Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T04:42:04Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T04:43:00Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-09T04:43:40Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-09T04:43:49Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26655",
+    "at": "2026-12-09T07:08:54Z",
+    "amount": 1933000,
+    "usual": 423000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-09T06:58:32Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T07:05:28Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-09T07:08:27Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26521",
+    "at": "2026-12-09T07:21:25Z",
+    "amount": 5392000,
+    "usual": 1099000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-09T07:08:03Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T07:13:00Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T07:13:28Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-09T07:14:01Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-09T07:20:36Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26998",
+    "at": "2026-12-09T11:46:13Z",
+    "amount": 717000,
+    "usual": 227000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-09T11:34:02Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T11:34:36Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T11:38:05Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T11:40:52Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-09T11:45:14Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26610",
+    "at": "2026-12-09T12:56:17Z",
+    "amount": 5288000,
+    "usual": 1138000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-09T12:44:21Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T12:45:58Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T12:48:09Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T12:49:35Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T12:53:08Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-09T12:55:19Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-09T12:56:08Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26969",
+    "at": "2026-12-09T13:03:48Z",
+    "amount": 3122000,
+    "usual": 982000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-09T12:50:20Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T12:52:22Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T12:58:21Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T13:01:44Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T13:02:25Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T13:03:30Z",
+        "kind": "login_new"
+      }
+    ],
+    "truth": 0
+  },
+  {
+    "id": "TD-26518",
+    "at": "2026-12-09T22:37:36Z",
+    "amount": 3555000,
+    "usual": 1199000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-09T22:25:42Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T22:29:07Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T22:29:27Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-09T22:31:23Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-09T22:37:32Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26600",
+    "at": "2026-12-09T22:40:53Z",
+    "amount": 4660000,
+    "usual": 836000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-09T22:30:45Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T22:32:27Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T22:33:42Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T22:36:24Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-09T22:37:33Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-26599",
+    "at": "2026-12-09T22:46:18Z",
+    "amount": 1297000,
+    "usual": 528000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-09T22:35:22Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T22:41:16Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T22:41:30Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-09T22:45:58Z",
+        "kind": "login_new"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-27020",
+    "at": "2026-12-10T08:54:53Z",
+    "amount": 532000,
+    "usual": 632000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-10T08:43:32Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T08:48:46Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T08:51:25Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T08:52:35Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-10T08:53:28Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-27370",
+    "at": "2026-12-10T16:43:04Z",
+    "amount": 2920000,
+    "usual": 754000,
+    "velocity": 6,
+    "events": [
+      {
+        "at": "2026-12-10T16:33:56Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T16:38:38Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T16:40:20Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-10T16:40:57Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-27098",
+    "at": "2026-12-10T17:11:35Z",
+    "amount": 1330000,
+    "usual": 622000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-10T16:57:14Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T16:59:01Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T17:00:05Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T17:01:25Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-10T17:07:06Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-27051",
+    "at": "2026-12-10T17:21:03Z",
+    "amount": 661000,
+    "usual": 1217000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-10T17:09:05Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T17:12:00Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T17:14:38Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T17:14:53Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T17:16:31Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-10T17:16:39Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-10T17:19:09Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 0
+  },
+  {
+    "id": "TD-27057",
+    "at": "2026-12-10T18:00:30Z",
+    "amount": 3557000,
+    "usual": 251000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-10T17:47:38Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T17:50:44Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T17:50:50Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T17:56:15Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-10T17:58:05Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-10T17:58:46Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-27350",
+    "at": "2026-12-10T18:48:09Z",
+    "amount": 1296000,
+    "usual": 142000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-10T18:34:42Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T18:35:06Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-10T18:45:00Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-27490",
+    "at": "2026-12-10T22:56:26Z",
+    "amount": 5852000,
+    "usual": 1132000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-10T22:42:22Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T22:44:12Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T22:46:55Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T22:49:25Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T22:51:14Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-10T22:55:53Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-27042",
+    "at": "2026-12-10T23:12:59Z",
+    "amount": 4152000,
+    "usual": 839000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-10T22:59:31Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T23:03:55Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T23:07:00Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-10T23:10:27Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-10T23:12:55Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-27772",
+    "at": "2026-12-11T00:11:31Z",
+    "amount": 2592000,
+    "usual": 575000,
+    "velocity": 6,
+    "events": [
+      {
+        "at": "2026-12-11T00:00:17Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T00:00:38Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T00:02:16Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T00:08:56Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-11T00:11:20Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-27737",
+    "at": "2026-12-11T01:17:32Z",
+    "amount": 425000,
+    "usual": 400000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-11T01:04:07Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T01:04:47Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T01:07:41Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T01:07:53Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T01:08:06Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T01:08:15Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-11T01:10:05Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 0
+  },
+  {
+    "id": "TD-27839",
+    "at": "2026-12-11T01:28:03Z",
+    "amount": 2752000,
+    "usual": 1209000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-11T01:14:33Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T01:17:48Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T01:18:30Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T01:21:15Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T01:24:00Z",
+        "kind": "login_new"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-27892",
+    "at": "2026-12-11T04:32:21Z",
+    "amount": 1658000,
+    "usual": 615000,
+    "velocity": 6,
+    "events": [
+      {
+        "at": "2026-12-11T04:17:36Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T04:20:04Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T04:29:42Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T04:30:42Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-11T04:30:50Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-27763",
+    "at": "2026-12-11T06:10:51Z",
+    "amount": 346000,
+    "usual": 379000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-11T05:56:06Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T06:02:44Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T06:03:24Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T06:04:15Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-11T06:10:43Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 0
+  },
+  {
+    "id": "TD-27997",
+    "at": "2026-12-11T09:43:45Z",
+    "amount": 708000,
+    "usual": 114000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-11T09:31:57Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T09:32:24Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T09:35:26Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T09:41:20Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-11T09:42:46Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-27741",
+    "at": "2026-12-11T10:31:19Z",
+    "amount": 3326000,
+    "usual": 881000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-11T10:17:31Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T10:18:56Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T10:20:37Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T10:20:45Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T10:21:36Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T10:26:55Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-11T10:29:10Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-11T10:30:53Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-27555",
+    "at": "2026-12-11T13:42:53Z",
+    "amount": 4133000,
+    "usual": 766000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-11T13:31:45Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T13:33:48Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T13:34:20Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T13:34:37Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T13:34:56Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-11T13:42:16Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-27699",
+    "at": "2026-12-11T17:09:28Z",
+    "amount": 854000,
+    "usual": 272000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-11T16:54:43Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T16:56:36Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T16:57:16Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T17:00:33Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T17:02:30Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-11T17:04:40Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-11T17:08:19Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 0
+  },
+  {
+    "id": "TD-27897",
+    "at": "2026-12-11T17:15:28Z",
+    "amount": 3341000,
+    "usual": 652000,
+    "velocity": 6,
+    "events": [
+      {
+        "at": "2026-12-11T17:01:41Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T17:03:42Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T17:12:19Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T17:13:02Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T17:13:30Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-11T17:14:09Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-11T17:15:13Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-27870",
+    "at": "2026-12-11T19:22:05Z",
+    "amount": 3388000,
+    "usual": 359000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-11T19:07:08Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T19:07:16Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-11T19:12:54Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-11T19:17:56Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-11T19:21:55Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28213",
+    "at": "2026-12-12T02:47:37Z",
+    "amount": 10094000,
+    "usual": 1068000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-12T02:38:33Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T02:39:50Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-12T02:40:40Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-12T02:46:38Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28194",
+    "at": "2026-12-12T03:03:19Z",
+    "amount": 9905000,
+    "usual": 773000,
+    "velocity": 6,
+    "events": [
+      {
+        "at": "2026-12-12T02:49:28Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T02:52:20Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T02:56:04Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T02:59:10Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T02:59:54Z",
+        "kind": "login_new"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28500",
+    "at": "2026-12-12T03:50:15Z",
+    "amount": 2788000,
+    "usual": 271000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-12T03:36:00Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T03:40:25Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T03:40:45Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T03:46:04Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-12T03:49:06Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28193",
+    "at": "2026-12-12T04:09:40Z",
+    "amount": 941000,
+    "usual": 282000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-12T03:55:01Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T03:57:36Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T03:58:50Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T04:03:30Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-12T04:06:36Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-12T04:07:14Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28373",
+    "at": "2026-12-12T08:38:14Z",
+    "amount": 1867000,
+    "usual": 746000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-12T08:23:48Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T08:24:12Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T08:24:37Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T08:26:51Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T08:27:26Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T08:30:12Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-12T08:31:17Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28477",
+    "at": "2026-12-12T10:46:07Z",
+    "amount": 1089000,
+    "usual": 732000,
+    "velocity": 2,
+    "events": [
+      {
+        "at": "2026-12-12T10:32:26Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T10:32:51Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T10:33:09Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T10:35:24Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T10:39:35Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T10:40:00Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-12T10:44:45Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-12T10:45:10Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 0
+  },
+  {
+    "id": "TD-28085",
+    "at": "2026-12-12T13:46:20Z",
+    "amount": 3111000,
+    "usual": 1034000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-12T13:37:48Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T13:40:57Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-12T13:41:06Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-12T13:44:55Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28022",
+    "at": "2026-12-12T15:11:42Z",
+    "amount": 6883000,
+    "usual": 1253000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-12T14:59:31Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T15:01:07Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T15:07:45Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T15:09:19Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T15:09:33Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T15:10:43Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-12T15:11:25Z",
+        "kind": "login_new"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28181",
+    "at": "2026-12-12T16:02:03Z",
+    "amount": 1529000,
+    "usual": 602000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-12T15:47:22Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T15:48:30Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T15:55:17Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T15:55:30Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-12T15:56:39Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28153",
+    "at": "2026-12-12T19:55:00Z",
+    "amount": 14781000,
+    "usual": 1150000,
+    "velocity": 2,
+    "events": [
+      {
+        "at": "2026-12-12T19:42:07Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T19:43:04Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T19:43:27Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T19:43:40Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T19:45:07Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T19:48:38Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-12T19:48:44Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-12T19:49:15Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28088",
+    "at": "2026-12-12T20:31:11Z",
+    "amount": 1011000,
+    "usual": 352000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-12T20:16:19Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T20:16:40Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T20:17:28Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T20:18:31Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T20:19:03Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-12T20:27:12Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-12T20:29:38Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28114",
+    "at": "2026-12-12T21:45:32Z",
+    "amount": 13654000,
+    "usual": 939000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-12T21:31:34Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T21:35:36Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T21:37:58Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T21:41:13Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T21:42:08Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-12T21:42:37Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-12T21:43:53Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28315",
+    "at": "2026-12-12T21:53:28Z",
+    "amount": 3737000,
+    "usual": 1066000,
+    "velocity": 2,
+    "events": [
+      {
+        "at": "2026-12-12T21:41:55Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T21:45:39Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T21:46:30Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T21:47:07Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-12T21:47:42Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-12T21:47:48Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 0
+  },
+  {
+    "id": "TD-28200",
+    "at": "2026-12-12T22:20:53Z",
+    "amount": 8454000,
+    "usual": 1259000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-12T22:10:08Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T22:12:04Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T22:12:14Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T22:14:08Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T22:14:57Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-12T22:16:17Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-12T22:17:08Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28367",
+    "at": "2026-12-12T23:07:44Z",
+    "amount": 1196000,
+    "usual": 72000,
+    "velocity": 2,
+    "events": [
+      {
+        "at": "2026-12-12T22:56:50Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T22:59:30Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-12T23:05:07Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-12T23:05:35Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-12T23:06:25Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28921",
+    "at": "2026-12-13T02:00:19Z",
+    "amount": 1764000,
+    "usual": 461000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-13T01:47:14Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T01:48:06Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T01:49:17Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T01:54:52Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T01:55:02Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-13T01:58:12Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28816",
+    "at": "2026-12-13T03:32:42Z",
+    "amount": 1092000,
+    "usual": 1117000,
+    "velocity": 2,
+    "events": [
+      {
+        "at": "2026-12-13T03:18:24Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T03:19:41Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T03:28:01Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T03:28:14Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T03:31:38Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T03:32:10Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-13T03:32:30Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 0
+  },
+  {
+    "id": "TD-28938",
+    "at": "2026-12-13T03:33:03Z",
+    "amount": 5156000,
+    "usual": 514000,
+    "velocity": 6,
+    "events": [
+      {
+        "at": "2026-12-13T03:24:14Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T03:24:59Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T03:25:54Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T03:27:00Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T03:30:33Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-13T03:32:04Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28599",
+    "at": "2026-12-13T05:12:24Z",
+    "amount": 818000,
+    "usual": 224000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-13T04:59:29Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T05:01:40Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T05:02:25Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T05:07:40Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-13T05:08:46Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-13T05:08:47Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28534",
+    "at": "2026-12-13T06:08:33Z",
+    "amount": 4251000,
+    "usual": 594000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-13T05:54:52Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T05:55:07Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T05:55:54Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T05:56:07Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T06:00:21Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-13T06:02:36Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-13T06:04:06Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28920",
+    "at": "2026-12-13T07:02:15Z",
+    "amount": 11834000,
+    "usual": 856000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-13T06:50:40Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T06:51:08Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-13T06:52:41Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-13T06:57:29Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28536",
+    "at": "2026-12-13T07:36:29Z",
+    "amount": 5969000,
+    "usual": 910000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-13T07:21:31Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T07:26:25Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T07:27:13Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T07:28:39Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T07:29:35Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T07:33:55Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-13T07:34:53Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-13T07:35:47Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29000",
+    "at": "2026-12-13T07:44:01Z",
+    "amount": 1790000,
+    "usual": 708000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-13T07:29:57Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T07:31:26Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T07:33:08Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T07:36:07Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T07:39:32Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-13T07:42:00Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28521",
+    "at": "2026-12-13T08:22:15Z",
+    "amount": 415000,
+    "usual": 336000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-13T08:07:51Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T08:07:56Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T08:08:32Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T08:09:31Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T08:14:19Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T08:15:22Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-13T08:20:04Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-13T08:20:57Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28842",
+    "at": "2026-12-13T10:07:53Z",
+    "amount": 1356000,
+    "usual": 529000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-13T09:53:19Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T09:55:44Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T09:58:48Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T10:06:52Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T10:07:12Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-13T10:07:17Z",
+        "kind": "login_known"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28934",
+    "at": "2026-12-13T11:43:44Z",
+    "amount": 10042000,
+    "usual": 792000,
+    "velocity": 2,
+    "events": [
+      {
+        "at": "2026-12-13T11:33:15Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T11:40:15Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-13T11:41:59Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 0
+  },
+  {
+    "id": "TD-28669",
+    "at": "2026-12-13T13:03:44Z",
+    "amount": 8375000,
+    "usual": 726000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-13T12:49:16Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T12:54:46Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T12:55:58Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T12:59:39Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T13:00:39Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T13:00:44Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-13T13:01:59Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-13T13:03:11Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28693",
+    "at": "2026-12-13T17:25:21Z",
+    "amount": 4638000,
+    "usual": 502000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-13T17:19:49Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T17:20:55Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T17:22:52Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T17:24:33Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-13T17:24:34Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28776",
+    "at": "2026-12-13T19:08:04Z",
+    "amount": 1639000,
+    "usual": 241000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-13T18:57:33Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T18:59:05Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T18:59:08Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-13T19:06:42Z",
+        "kind": "login_new"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28611",
+    "at": "2026-12-13T20:09:31Z",
+    "amount": 2324000,
+    "usual": 466000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-13T19:56:39Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T19:56:41Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T20:02:38Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T20:05:10Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T20:07:29Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-13T20:08:04Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28744",
+    "at": "2026-12-13T20:30:25Z",
+    "amount": 873000,
+    "usual": 386000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-13T20:15:39Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T20:19:37Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T20:25:15Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-13T20:27:48Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28630",
+    "at": "2026-12-13T21:47:32Z",
+    "amount": 3522000,
+    "usual": 546000,
+    "velocity": 6,
+    "events": [
+      {
+        "at": "2026-12-13T21:33:05Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T21:34:36Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T21:36:34Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T21:37:18Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T21:38:00Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T21:38:48Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-13T21:43:55Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-13T21:47:18Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-28575",
+    "at": "2026-12-13T23:25:15Z",
+    "amount": 3571000,
+    "usual": 953000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-13T23:11:46Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T23:14:40Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T23:16:53Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T23:19:31Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-13T23:21:06Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-13T23:23:54Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29452",
+    "at": "2026-12-14T00:08:07Z",
+    "amount": 7023000,
+    "usual": 851000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-13T23:58:31Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T23:59:50Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-13T23:59:52Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T00:01:48Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T00:02:18Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-14T00:06:04Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29351",
+    "at": "2026-12-14T02:53:09Z",
+    "amount": 592000,
+    "usual": 275000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-14T02:38:52Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T02:44:10Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T02:44:20Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T02:44:57Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T02:45:08Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T02:46:11Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-14T02:48:31Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-14T02:51:32Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29131",
+    "at": "2026-12-14T08:24:11Z",
+    "amount": 1854000,
+    "usual": 944000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-14T08:09:20Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T08:10:44Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T08:11:54Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T08:13:43Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T08:13:59Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T08:14:50Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-14T08:17:10Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-14T08:23:24Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29260",
+    "at": "2026-12-14T10:26:51Z",
+    "amount": 4343000,
+    "usual": 1011000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-14T10:12:12Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T10:12:19Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T10:14:09Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T10:17:34Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T10:18:13Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-14T10:18:36Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-14T10:20:53Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29141",
+    "at": "2026-12-14T10:36:34Z",
+    "amount": 3880000,
+    "usual": 186000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-14T10:22:58Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T10:23:57Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T10:25:03Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T10:33:02Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-14T10:34:37Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29491",
+    "at": "2026-12-14T13:49:03Z",
+    "amount": 492000,
+    "usual": 253000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-14T13:34:12Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T13:34:27Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T13:37:39Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T13:37:52Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T13:42:35Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-14T13:44:55Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-14T13:47:19Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29180",
+    "at": "2026-12-14T17:49:29Z",
+    "amount": 1116000,
+    "usual": 234000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-14T17:37:47Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T17:40:41Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T17:43:34Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-14T17:43:58Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-14T17:45:52Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29399",
+    "at": "2026-12-14T18:13:39Z",
+    "amount": 4556000,
+    "usual": 870000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-14T17:59:38Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T18:01:18Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T18:07:17Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T18:07:46Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T18:09:28Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T18:12:30Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-14T18:13:00Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29082",
+    "at": "2026-12-14T20:32:00Z",
+    "amount": 4926000,
+    "usual": 1120000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-14T20:18:03Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T20:23:24Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T20:30:14Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T20:30:34Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T20:30:38Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-14T20:31:27Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29484",
+    "at": "2026-12-14T21:22:36Z",
+    "amount": 993000,
+    "usual": 253000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-14T21:07:47Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T21:08:22Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T21:11:22Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-14T21:15:58Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-14T21:18:34Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-14T21:20:30Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29961",
+    "at": "2026-12-15T01:47:03Z",
+    "amount": 2370000,
+    "usual": 943000,
+    "velocity": 6,
+    "events": [
+      {
+        "at": "2026-12-15T01:33:06Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T01:35:09Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T01:37:30Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T01:38:53Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T01:46:06Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-15T01:46:08Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-15T01:46:49Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29758",
+    "at": "2026-12-15T05:38:55Z",
+    "amount": 4231000,
+    "usual": 832000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-15T05:26:10Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T05:26:12Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T05:29:51Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T05:32:40Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T05:32:49Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-15T05:33:56Z",
+        "kind": "login_new"
+      }
+    ],
+    "truth": 0
+  },
+  {
+    "id": "TD-29876",
+    "at": "2026-12-15T06:42:46Z",
+    "amount": 1599000,
+    "usual": 409000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-15T06:35:08Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T06:36:44Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T06:37:34Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T06:38:02Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-15T06:42:08Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-15T06:42:40Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29624",
+    "at": "2026-12-15T07:39:42Z",
+    "amount": 3502000,
+    "usual": 795000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-15T07:26:10Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T07:29:48Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T07:32:00Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T07:34:03Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T07:34:58Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-15T07:36:42Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-15T07:38:56Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29987",
+    "at": "2026-12-15T12:27:04Z",
+    "amount": 1096000,
+    "usual": 226000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-15T12:13:05Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T12:14:45Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T12:19:39Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-15T12:23:18Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29576",
+    "at": "2026-12-15T12:33:17Z",
+    "amount": 3016000,
+    "usual": 315000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-15T12:18:38Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T12:20:39Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T12:21:20Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T12:29:32Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T12:30:11Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-15T12:31:23Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29989",
+    "at": "2026-12-15T12:54:07Z",
+    "amount": 5971000,
+    "usual": 1089000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-15T12:39:56Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T12:43:44Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T12:47:09Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T12:47:26Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T12:48:10Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-15T12:48:28Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-15T12:49:27Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29605",
+    "at": "2026-12-15T12:57:50Z",
+    "amount": 3157000,
+    "usual": 932000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-15T12:45:17Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T12:46:05Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T12:46:24Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T12:54:19Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-15T12:57:25Z",
+        "kind": "login_new"
+      }
+    ],
+    "truth": 0
+  },
+  {
+    "id": "TD-29802",
+    "at": "2026-12-15T14:56:23Z",
+    "amount": 1668000,
+    "usual": 207000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-15T14:41:33Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T14:41:53Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T14:44:21Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T14:44:30Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T14:47:35Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-15T14:49:55Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29680",
+    "at": "2026-12-15T15:48:18Z",
+    "amount": 977000,
+    "usual": 357000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-15T15:36:06Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T15:40:22Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T15:44:52Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T15:46:28Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-15T15:47:36Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-15T15:48:03Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29851",
+    "at": "2026-12-15T16:32:38Z",
+    "amount": 1102000,
+    "usual": 1189000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-15T16:19:04Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T16:23:59Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T16:26:35Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T16:29:57Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-15T16:31:36Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-30000",
+    "at": "2026-12-15T16:44:03Z",
+    "amount": 6127000,
+    "usual": 791000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-15T16:29:47Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T16:32:34Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T16:35:57Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T16:36:59Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T16:39:05Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T16:40:27Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-15T16:41:47Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29834",
+    "at": "2026-12-15T19:17:57Z",
+    "amount": 3071000,
+    "usual": 127000,
+    "velocity": 3,
+    "events": [
+      {
+        "at": "2026-12-15T19:06:07Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T19:07:30Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-15T19:13:11Z",
+        "kind": "login_new"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29881",
+    "at": "2026-12-15T21:03:49Z",
+    "amount": 1382000,
+    "usual": 509000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-15T20:52:33Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T20:53:25Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T20:56:14Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T20:56:52Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T20:58:15Z",
+        "kind": "password_reset"
+      },
+      {
+        "at": "2026-12-15T21:00:26Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-15T21:01:20Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29746",
+    "at": "2026-12-15T22:57:36Z",
+    "amount": 1025000,
+    "usual": 291000,
+    "velocity": 5,
+    "events": [
+      {
+        "at": "2026-12-15T22:42:56Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T22:47:21Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T22:47:27Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T22:52:21Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-15T22:54:08Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29950",
+    "at": "2026-12-15T23:17:39Z",
+    "amount": 2567000,
+    "usual": 878000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-15T23:04:23Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T23:06:18Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T23:06:42Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T23:11:19Z",
+        "kind": "login_known"
+      },
+      {
+        "at": "2026-12-15T23:16:14Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  },
+  {
+    "id": "TD-29781",
+    "at": "2026-12-15T23:36:30Z",
+    "amount": 2835000,
+    "usual": 1261000,
+    "velocity": 4,
+    "events": [
+      {
+        "at": "2026-12-15T23:21:52Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T23:22:03Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T23:23:33Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T23:27:56Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T23:32:07Z",
+        "kind": "auth_failed"
+      },
+      {
+        "at": "2026-12-15T23:32:28Z",
+        "kind": "login_new"
+      },
+      {
+        "at": "2026-12-15T23:36:19Z",
+        "kind": "add_payee"
+      }
+    ],
+    "truth": 1
+  }
+]
